@@ -53,8 +53,7 @@ login("Admin", "admin@123")
 
 function sum(a, b)
 {
-   console.log(a+b);
-    
+   console.log(a+b);   
 }
 
 console.log(sum(5, 5))   //10
@@ -106,3 +105,5 @@ console.log(sendMessage())
 let name = "Monika"
 let age = 34
 let isPresent = true
+
+
