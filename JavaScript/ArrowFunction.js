@@ -48,3 +48,5 @@ let salaryCalculation = (basic, hra, allowance)=>basic + hra + allowance
 
 console.log(salaryCalculation(10000,20000, 3000))
 
+
+

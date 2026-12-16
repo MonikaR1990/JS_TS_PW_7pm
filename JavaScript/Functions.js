@@ -107,3 +107,16 @@ let age = 34
 let isPresent = true
 
 
+let sname = "Mani"  //Global Variable
+
+function display()
+{
+    let sage = 25    //Local Variable
+    console.log(sname)
+    console.log(sage)
+}
+
+display()
+
+console.log(sname)
+//console.log(sage)
