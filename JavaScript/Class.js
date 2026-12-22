@@ -73,11 +73,71 @@ class Student
 let stud1 = new Student("Mani", 101, 17) //constructor called first
 stud1.displayStudentDetails()
 
+console.log(stud1)
+console.log(stud1.name)
+
 let stud2 = new Student("Ram", 102, 16)
 stud2.displayStudentDetails()
 
 let stud3 = new Student("Babu", 103, 18)
 stud2.displayStudentDetails()
+
+class BankAccount
+{
+    //Properties
+    constructor(accountNumber, accountHolder, balance)
+    {
+        this.accountNumber = accountNumber
+        this.accountHolder = accountHolder
+        this.balance = balance  //6000
+    }
+
+    //Methods
+    deposit(amount)
+    {
+        if(amount>0)
+        {
+            this.balance = this.balance + amount
+            console.log(`Amount Deposited Rs.${amount}`)
+        }
+        else
+        {
+            console.log("Invalid Deposit Amount")
+        }
+    }
+    withdraw(amount)
+    {
+        if(amount<=this.balance)
+        {
+            this.balance = this.balance - amount
+            console.log(`Amount Withdrawn: ${amount}`)
+        }
+        else
+        {
+            console.log("Insufficient Balance")
+        }
+    }
+    showBalance()
+    {
+        console.log(`Balance: ${this.balance}`)
+    }
+}
+
+let ba1 = new BankAccount("ICICI67876876", "Bala", 5000)
+ba1.deposit(5000)
+ba1.showBalance()
+ba1.withdraw(4000)
+ba1.showBalance()
+
+let ba2 = new BankAccount("KVB1798798", "Hari", 2000)
+ba2.deposit()
+
+let empName = "Salma"
+
+empName = 100;
+
+
+console.log(empName)
 
 
 
